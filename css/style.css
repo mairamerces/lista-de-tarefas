@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+body {
+    font-family: "Arimo", sans-serif;
+    background: whitesmoke;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.add-tarefas {
+    width: 80%;
+    margin: 10px auto;
+    display: flex;
+
+}
+
+.add {
+    padding: 20px 40px;
+    font-size: 18px;
+    border-radius: 8px 0px 0px 8px;
+    width: 65%;
+    font-family: "Arimo", sans-serif;
+}
+
+.btn-add {
+    padding: 20px 40px;
+    font-size: 18px;
+    background: green;
+    color: white;
+    border-radius: 0px 8px 8px 0px;
+    flex: 1;
+    cursor: pointer;
+    border: none;
+    font-family: "Arimo", sans-serif;
+}
+
+#areaLista {
+    display: flex;
+    flex-flow: row wrap;
+    width: 80%;
+    margin: 40px auto;
+}
+
+.item {
+    display: flex;
+    background: white;
+    height: 60px;
+    width: 100%;
+    box-shadow: 0 0 20px #ccc;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.item-icone {
+    flex: 15%;
+    text-align: center;
+}
+
+#icone {
+    cursor: pointer;
+}
+
+.item-nome {
+    flex: 60%;
+}
+
+.item-botao {
+    flex: 25%;
+}
+
+.delete {
+    margin: 0;
+    color: white;
+    background: red;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.delete span {
+    font-size: 19px;
+    padding-bottom: 1px;
+}
+
+.item.clicado {
+    background: rgb(205, 252, 209);
+}
+
+.item.clicado .item-nome {
+    text-decoration: line-through;
+    color: gray;
+}
